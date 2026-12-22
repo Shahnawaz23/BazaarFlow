@@ -1,0 +1,51 @@
+
+spring:
+  application:
+    name: user-service
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/bazaarflow_user
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8081
+
+# Logging configuration
+#
+#logging:
+#  file:
+#    name: C:/Users/shahn/OneDrive/Desktop/BazaarFlow/user-service/logs/user-service.log
+#
+#  level:
+#    root: INFO
+#    com.bazaarflow.user_service: DEBUG
+#    org.springframework: INFO
+#    org.springframework.security: WARN
+#    sun.rmi: WARN
+#    javax.management: WARN
+#
+#  pattern:
+#    console: "%d{yyyy-MM-dd HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n"
+#    file: "%d{yyyy-MM-dd HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n"
+
+
+
+logging:
+  level:
+    root: INFO
+    com.bazaarflow.user: DEBUG
+  file:
+    name: logs/user-service.log
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n"
